@@ -1,4 +1,4 @@
-package dev.ia;
+package dev.ia.config;
 
 import dev.langchain4j.data.document.Document;
 import dev.langchain4j.data.document.DocumentSplitter;

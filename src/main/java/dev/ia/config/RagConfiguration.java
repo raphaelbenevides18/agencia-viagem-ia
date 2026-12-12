@@ -1,4 +1,4 @@
-package dev.ia;
+package dev.ia.config;
 
 import dev.langchain4j.data.segment.TextSegment;
 import dev.langchain4j.model.embedding.EmbeddingModel;
